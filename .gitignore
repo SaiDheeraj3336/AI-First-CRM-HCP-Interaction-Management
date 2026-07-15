@@ -1,0 +1,25 @@
+# Frontend dependencies
+frontend/node_modules/
+node_modules/
+
+# Python virtual environment
+backend/venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables / API keys
+.env
+backend/.env
+frontend/.env
+
+# Build files
+frontend/dist/
+dist/
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
